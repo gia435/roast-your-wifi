@@ -1,0 +1,11 @@
+*.keypair.json
+makefun-keypair.json
+.env
+.env.*
+out/
+output/
+entry.txt
+transcripts.tar.gz
+*.tar.gz
+node_modules/
+__pycache__/
